@@ -1,0 +1,11 @@
+# dsh-multi-furniture · 多功能家具
+
+## 工具
+
+- `multi_furniture`：多功能家具：按参数返回小户型空间利用方案。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-multi-furniture
+```
